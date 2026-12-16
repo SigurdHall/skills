@@ -43,6 +43,10 @@ Treat the file as the local layoutkatalog for report-page patterns. Use it to pr
 5. Register new report pages in `.Report/definition/pages/pages.json`, not only by creating a page folder.
 6. Validate changed report JSON with `ConvertFrom-Json`; for complex visuals, state clearly when Power BI Desktop manual validation is still needed.
 
+## Model write rule (from 2026-12-16)
+
+`uit-powerbi-modellkatalog` is the only source for the semantic models in `modellkatalog-utgaver.json` in ws_okonomi and ws_okonomi_ppu (MD26). Their TMDL is generated with `python -m modellkatalog generer` and is never edited by hand. Change measures, tables and profiles in the catalog repo through a PR with green tests. Writing with powerbi-modeling-mcp against a generated model is forbidden, in Desktop and in Fabric. Reads and DAX queries are allowed. The rules below describe what the generated models must contain, not where to edit. See skill `uit-modellkatalog`. Report folders (PBIR) are still written by their own generators.
+
 ## UiT Finance Semantic Model Rules
 
 For UiT finance dashboards:

@@ -18,7 +18,7 @@ Categories:
 
 Current skills:
 
-- powerbi: `powerbi-pbip`, `semantic-model-metadata`, `okonomimodell-sporringer`
+- powerbi: `powerbi-pbip`, `semantic-model-metadata`, `okonomimodell-sporringer`, `uit-modellkatalog`
 - presentation: `html-report-builder`, `presentation-factory`, `uit-deck-generator`
 - orchestration: `design-bi-report-wireframes`, `pbip-full-report`, `powerbi-report-production-loop`, `semantic-model-migration`
 - fabric: `fabric-documentation` (hub) + doc-type skills
@@ -46,6 +46,9 @@ Current skills:
 - Any DAX query against Okonomimodell (control, measure test, smoke test, data
   exploration) → `powerbi/okonomimodell-sporringer` first: PPU copy by default,
   live F8 model only for 5 small smoke-test calls per day.
+- Any change to the ws_okonomi / ws_okonomi_ppu semantic models (measures, tables,
+  new model, TMDL, MCP writes) → `powerbi/uit-modellkatalog` first: generated from
+  `uit-powerbi-modellkatalog`, never hand-edited, no powerbi-modeling-mcp writes.
 - Build a complete report end to end → `orchestration/pbip-full-report`, pulling
   mechanics from Fabric skills.
 - Design or regenerate a report across Power BI, React, and/or HTML →
