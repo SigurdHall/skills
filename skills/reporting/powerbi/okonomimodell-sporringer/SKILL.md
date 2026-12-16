@@ -17,6 +17,10 @@ ID-er, vertsnavn og de målte spørringene står i `references/private/okonomimo
 4. **Minnefeil på PPU** («Resource Governance … memory limit»): del spørringen opp etter år, `dim_periode[periode_aar]`, og kjør år for år. Feiler ett år også, skriv spørringen som aggregert T-SQL mot SQL-endepunktet til gold-lakehouset. Den regnes som bakgrunns-CU.
 5. **F8 bare for røyktest og deploy.** Høyst 5 kall per dag. Hvert kall skal være av klasse S (se under) og må først være kjørt på PPU. Skriptet håndhever begge deler.
 
+## Skriveregel for modellene
+
+Fra 16.12.2026 er `uit-modellkatalog` (repoet `uit-powerbi-modellkatalog`) eneste kilde for modellene i `modellkatalog-utgaver.json` i ws_okonomi og ws_okonomi_ppu. Spørringer er lesing og er fortsatt lov. Retter en spørring en feil i et mål, gjøres rettingen i katalogrepoet gjennom PR med grønn test, ikke i TMDL og ikke med skriving via powerbi-modeling-mcp. Se skillen `uit-modellkatalog`.
+
 ## Størrelsesklasser
 
 Klassen settes etter svartid på PPU. Målingene ble gjort med ca. 14 mill. rader i regnskapsfakta.
